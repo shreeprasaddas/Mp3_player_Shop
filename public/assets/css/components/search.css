@@ -1,0 +1,108 @@
+/* Search Container Styles */
+.search-container {
+    position: relative;
+    flex: 1;
+    max-width: 600px;
+    margin: 0 20px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.search-input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.1);
+    outline: none;
+}
+
+/* Live Search Results Styles */
+.search-results {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #0b0b0b;
+    border: 1px solid rgba(255,255,255,0.04);
+    border-radius: 5px;
+    margin-top: 5px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    display: none;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.search-results.active {
+    display: block;
+}
+
+.search-result-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.02);
+    cursor: pointer;
+    transition: background-color 0.12s ease;
+    text-decoration: none;
+    color: var(--white);
+}
+
+.search-result-item:last-child {
+    border-bottom: none;
+}
+
+.search-result-item:hover {
+    background-color: rgba(255,255,255,0.02);
+}
+
+.search-result-image {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 15px;
+}
+
+.search-result-info {
+    flex: 1;
+}
+
+.search-result-name {
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.search-result-name {
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 4px;
+}
+.search-result-details {
+    font-size: 0.85rem;
+    color: var(--gray);
+    margin-bottom: 4px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+.search-result-price {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+/* Category-specific styling */
+.search-result-item.category .search-result-image { display: none; }
+.search-result-item.category .search-result-details { color: var(--primary); }
+
+/* Make sure dropdown is above other elements */
+.search-results {
+    z-index: 9999;
+}

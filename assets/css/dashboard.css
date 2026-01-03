@@ -1,0 +1,262 @@
+/* Dashboard Styles */
+.dashboard {
+    padding: 40px 0;
+}
+
+.dashboard-header {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.dashboard-header h1 {
+    font-size: 32px;
+    color: var(--white);
+    margin-bottom: 10px;
+}
+
+.dashboard-header p {
+    color: var(--gray);
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.dashboard-section {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+}
+
+.dashboard-section h2 {
+    font-size: 24px;
+    color: var(--white);
+    margin-bottom: 25px;
+}
+
+/* Profile Form */
+.profile-form,
+.password-form {
+    display: grid;
+    gap: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--gray);
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--dark);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: var(--white);
+    transition: var(--transition);
+}
+
+.form-control:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+/* Orders List */
+.orders-list {
+    display: grid;
+    gap: 20px;
+}
+
+.order-card {
+    background: var(--dark);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 15px;
+}
+
+.order-header h3 {
+    color: var(--white);
+    margin-bottom: 5px;
+}
+
+.order-date {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.order-status {
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.order-status.pending {
+    background: rgba(243, 156, 18, 0.2);
+    color: #f39c12;
+}
+
+.order-status.processing {
+    background: rgba(52, 152, 219, 0.2);
+    color: #3498db;
+}
+
+.order-status.shipped {
+    background: rgba(46, 204, 113, 0.2);
+    color: #2ecc71;
+}
+
+.order-status.delivered {
+    background: rgba(39, 174, 96, 0.2);
+    color: #27ae60;
+}
+
+.order-status.cancelled {
+    background: rgba(231, 76, 60, 0.2);
+    color: #e74c3c;
+}
+
+.order-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-bottom: 15px;
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.order-info span {
+    color: var(--white);
+}
+
+/* Wishlist Grid */
+.wishlist-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.wishlist-item {
+    display: flex;
+    gap: 20px;
+    background: var(--dark);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.wishlist-item img {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.wishlist-item-info {
+    flex: 1;
+}
+
+.wishlist-item-info h3 {
+    color: var(--white);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.wishlist-item-price {
+    color: var(--primary);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.wishlist-item-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-sm {
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+/* View All Link */
+.view-all {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.view-all:hover {
+    text-decoration: underline;
+}
+
+/* No Items Message */
+.no-items {
+    color: var(--gray);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-section {
+        padding: 20px;
+    }
+
+    .wishlist-item {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .wishlist-item img {
+        width: 120px;
+        height: 120px;
+    }
+
+    .wishlist-item-actions {
+        justify-content: center;
+    }
+
+    .order-header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .order-info {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .dashboard-header h1 {
+        font-size: 28px;
+    }
+
+    .dashboard-section h2 {
+        font-size: 20px;
+    }
+
+    .btn-sm {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+}

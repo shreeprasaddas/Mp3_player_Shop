@@ -1,0 +1,128 @@
+:root {
+  --black: #000000;
+  --dark: #222222;
+  --teal: #1dcd9f;
+  --green: #169976;
+}
+
+.login-box {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 40px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+  margin: 40px auto;
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.login-form input,
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="password"],
+.signup-form input[type="tel"] {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background-color: rgba(255, 255, 255, 0.05);
+  color: white;
+  box-sizing: border-box;
+}
+
+input::placeholder {
+  color: #ccc;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--teal);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s;
+}
+
+.button:hover {
+  transform: scale(1.05);
+}
+
+.text-center {
+  text-align: center;
+  margin-top: 15px;
+  color: white;
+}
+
+.link {
+  color: var(--teal);
+  text-decoration: none;
+}
+
+.hidden {
+  display: none;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+  color: white;
+}
+
+.checkbox input {
+  margin-right: 10px;
+}
+
+.error-message {
+  background-color: rgba(255, 0, 0, 0.1);
+  border: 1px solid rgba(255, 0, 0, 0.3);
+  color: #ff6b6b;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.success-message {
+  background-color: rgba(29, 205, 159, 0.1);
+  border: 1px solid rgba(29, 205, 159, 0.3);
+  color: #1dcd9f;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .login-box {
+    width: 95%;
+    padding: 20px;
+    margin: 20px auto;
+  }
+}

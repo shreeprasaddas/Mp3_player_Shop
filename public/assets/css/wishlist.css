@@ -1,0 +1,40 @@
+/* Wishlist page specific styles */
+.wishlist-page {
+  /* allow spacing around content */
+  padding-top: 16px;
+}
+
+.wishlist-page h1 {
+  margin-bottom: 16px;
+}
+
+.wishlist-page .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.wishlist-page .card {
+  align-items: center; /* center content vertically when image is present */
+  text-align: center;
+}
+
+/* Thumbnail box for wishlist items */
+.wishlist-page .card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+  margin: 12px auto;
+  border-radius: 8px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .wishlist-page .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 576px) {
+  .wishlist-page .grid { grid-template-columns: 1fr; }
+  .wishlist-page .card img { width: 100px; height: 100px; }
+}

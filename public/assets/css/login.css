@@ -1,0 +1,22 @@
+/* Scoped login styles under .login-page to avoid affecting other pages */
+.login-page .login-surface { background: rgba(255,255,255,0.02); border-radius: 12px; padding: 28px; box-shadow: 0 6px 18px rgba(0,0,0,0.5); }
+.login-page .login-container { max-width: 420px; margin: 0 auto; }
+.login-page .form-title { text-align: center; color: var(--white); margin-bottom: 22px; font-size: 1.6rem; }
+.login-page .form-group { margin-bottom: 16px; }
+.login-page label { display:block; color:var(--gray); margin-bottom:8px; }
+.login-page .input-group { position: relative; }
+.login-page .input-group i { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--gray); }
+.login-page .input-group input { width:100%; padding:12px 12px 12px 38px; border-radius:6px; border:1px solid var(--border); background: transparent; color:var(--white); }
+.login-page .input-group input:focus { border-color: var(--primary); outline: none; }
+.login-page .error-message { background: rgba(255,76,76,0.08); color: #ff6b6b; padding:12px; border-radius:6px; margin-bottom: 18px; border:1px solid rgba(255,76,76,0.15); text-align:center; }
+.login-page .form-actions { margin-top: 18px; }
+.login-page .btn-login { background: var(--primary); color: var(--black); padding:12px 20px; border:none; border-radius:6px; cursor:pointer; width:100%; font-weight:600; }
+.login-page .btn-login:hover { background: var(--primary-dark); }
+.login-page .signup-link { margin-top:14px; text-align:center; color:var(--gray); }
+.login-page .signup-link a { color:var(--primary); text-decoration:none; font-weight:500; }
+.login-page .signup-link a:hover { text-decoration: underline; }
+
+@media (max-width: 576px) {
+  .login-page .login-surface { margin: 20px; padding: 18px; }
+  .login-page .form-title { font-size: 1.3rem; }
+}
